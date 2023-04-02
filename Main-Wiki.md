@@ -16,7 +16,7 @@ As the project and groups were not created yet, nothing happened this week.
 2. Each group member was added as collaborator in the project.
 3. The repository was cloned locally by the team members.
 
-### Week 4
+## Week 4
 1. The group held a meeting discussing additional functionalities the app should contain.
 2. Each new feature was carefully considered and then documented.
 3. The improved project description, including the type and number of users, was submitted to the lab professor.
