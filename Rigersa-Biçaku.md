@@ -1,6 +1,6 @@
 # Week 1
 
-The project idea and the groups were not created yet, nothing happened this week except we learned somethings for github
+The project idea and the groups were not created yet, nothing happened this week except we learned some things for github 
 
 # Week 2
 We created a group of 6.
