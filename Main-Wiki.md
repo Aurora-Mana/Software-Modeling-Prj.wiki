@@ -22,4 +22,6 @@ As the project and groups were not created yet, nothing happened this week.
 3. The improved project description, including the type and number of users, was submitted to the lab professor.
 4. The description was added to the repository as a README file.
 
+[MeetingReportForm (1).docx](https://github.com/Aurora-Mana/Software-Modeling-Prj/files/11138088/MeetingReportForm.1.docx)
+
 
