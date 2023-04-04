@@ -1,1 +1,25 @@
-Welcome to the Software-Modeling-Prj wiki!
+# This wiki will document the group's progress throughout each week.
+
+## Week 1
+As the project and groups were not created yet, nothing happened this week.
+
+
+## Week 2
+1. We created the group.
+2. Each member created their account on GitHub and downloaded git on their personal computers.
+3. The leader created a repository for the project.
+4. Group formation and repository link was confirmed with the teacher via google spreadsheet.
+
+
+## Week 3
+1. The application idea was presented in class.
+2. Each group member was added as collaborator in the project.
+3. The repository was cloned locally by the team members.
+
+## Week 4
+1. The group held a meeting discussing additional functionalities the app should contain.
+2. Each new feature was carefully considered and then documented.
+3. The improved project description, including the type and number of users, was submitted to the lab professor.
+4. The description was added to the repository as a README file.
+
+[MeetingReportForm (1).docx](https://github.com/Aurora-Mana/Software-Modeling-Prj/files/11138088/MeetingReportForm.1.docx)
