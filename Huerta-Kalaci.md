@@ -1,5 +1,6 @@
 ## Week 2
-Joined the group.
+Joined the group
+.
 
 ## Week 3
 Joined the repository via invite and used Git bash to clone the repository locally.
