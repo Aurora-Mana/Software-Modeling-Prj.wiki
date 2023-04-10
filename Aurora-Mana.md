@@ -13,3 +13,7 @@ The idea for our project was presented in class. I added each member as a collab
 
 ## Week 4
 The group held a meeting to discuss further functionalities we could add to the application. Each member suggested their ideas, which were then considered among ourselves and documented by me. I proposed adding a ranking feature to our program, overseen by the manager manually, listing the top buyers of the week or potentially month and offering a discount or free gift to the top 3 users. All suggestions were written down in README file, which I then uploaded to the group's repository, as well as emailed to the lab professor for confirmation. Additionally I was tasked with researching the topics learning during the lectures and how to best implement them to our project. 
+
+
+## Week 3
+The group held a meeting discussing wikis and division of work. It was decided I would be responsible for the constraints section in the requirements documentation. After adding the constraints, I committed the change to the repository and completed the general wiki for week 5.
