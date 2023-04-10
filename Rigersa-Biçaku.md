@@ -14,6 +14,5 @@ I was added as a collaborator in the project and I cloned the repository locally
 The group held a meeting discussing additional functionalities that  the app should contain where 
 I was given the duty to research online for the best click and brick shops and there is where I came up proposing a combination of PharmaCity and Zara online platforms to create the PharmaLine platform, and implementing features like order tracking, multiple payment options, and a wishlist to enhance the user experience.
 
-# Week 5 
 # Week 5
 The group held a meeting discussing wikis and division of work after talking with the teacher on what we should add or change on our project . It was decided I would be responsible for the product/service description and also for the users characteristics section in the requirements documentation. After adding them on git ,here I am writing on wiki what I have done for the week .
