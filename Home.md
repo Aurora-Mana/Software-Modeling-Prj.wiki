@@ -23,3 +23,10 @@ As the project and groups were not created yet, nothing happened this week.
 4. The description was added to the repository as a README file.
 
 [MeetingReportForm (1).docx](https://github.com/Aurora-Mana/Software-Modeling-Prj/files/11138088/MeetingReportForm.1.docx)
+
+## Week 5
+1. The group held a meeting discussing how the wikis should be organized and the division of work.
+2. After consulting with the teacher the group finalized the individual responsibilities for the week.
+3. The group completed the first two chapters of the Requirements Documentation.
+
+[MeetingReportForm (2).docx](https://github.com/Aurora-Mana/Software-Modeling-Prj/files/11194087/MeetingReportForm.2.docx)
