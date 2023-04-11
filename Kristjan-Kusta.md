@@ -1,7 +1,7 @@
-# **Week 1
+# **Week**
 During this week, no progress was made on the project, as the project idea and group members had not yet been determined. However, some time was spent learning about Github.
 
-# **Week 2
+# **Week 2**
 In week 2, a group of six was formed for the project. On the same day, I created a Github account and installed Git on my laptop. Later, the team leader created the project repository.
 
 # **Week 3**
