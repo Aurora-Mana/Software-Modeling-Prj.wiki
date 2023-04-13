@@ -11,4 +11,4 @@ I took part in the weekly meeting where I pitched the ideas:
 2. The owner should have the option to manage the blog by adding or removing offers. They should be the only ones to declare sales on certain products and what coupons are active.
 
 ## Week 5
-Took part in the weekly meeting and got assigned the duty to write down the assumptions about our project. After making the needed changes of the document, I committed the changes in GitHub. 
+Took part in the weekly meeting and got assigned the duty to write down the assumptions about our project. After adding assumptions in the document, I committed the changes in GitHub. 
