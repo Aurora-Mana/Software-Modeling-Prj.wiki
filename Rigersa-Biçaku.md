@@ -16,3 +16,7 @@ I was given the duty to research online for the best click and brick shops and t
 
 # Week 5
 The group held a meeting discussing wikis and division of work after talking with the teacher on what we should add or change on our project . It was decided I would be responsible for the product/service description and also for the users characteristics section in the requirements documentation. After adding them on git ,here I am writing on wiki what I have done for the week .
+
+# Week 6 
+For this week I was responsible to create some activity diagrams . I did the user log in / adding new products / purchasing products activity diagrams and uploaded them on git .
+
