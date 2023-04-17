@@ -12,3 +12,14 @@ I took part in the weekly meeting where I pitched the ideas:
 
 ## Week 5
 Took part in the weekly meeting and got assigned the duty to write down the assumptions about our project. After adding assumptions in the document, I committed the changes in GitHub. 
+
+## Week 6
+During this week I was grouped up with Aurora Mana and we were assigned the duty to design the State Diagrams of PharmaLine. After discussing some of the functionalities of the app we decided that there should be 5 state diagrams created:
+
+1. State diagrams for online users.
+2. State diagrams for clerks.
+3. State diagram for managers.
+4. State diagram for admin/owner.
+5. State diagram for Wishlist.
+
+I created the state diagram for the clerks and admin/owner.
