@@ -30,3 +30,9 @@ As the project and groups were not created yet, nothing happened this week.
 3. The group completed the first two chapters of the Requirements Documentation.
 
 [MeetingReportForm (2).docx](https://github.com/Aurora-Mana/Software-Modeling-Prj/files/11194087/MeetingReportForm.2.docx)
+
+## Week 6
+1. The group held a meeting discussing division of work for the week.
+2. The group completed the use cases, activity and state diagrams for the project.
+
+[MeetingReportForm (3).docx](https://github.com/Aurora-Mana/Software-Modeling-Prj/files/11257128/MeetingReportForm.3.docx)
