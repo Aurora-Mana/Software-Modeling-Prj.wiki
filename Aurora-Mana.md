@@ -17,3 +17,6 @@ The group held a meeting to discuss further functionalities we could add to the 
 
 ## Week 5
 The group held a meeting discussing wikis and division of work. It was decided I would be responsible for the constraints section in the requirements documentation. After adding the constraints, I committed the change to the repository and completed the general wiki for week 5.
+
+## Week 6
+The group held a meeting discussing division of work. It was decided I, as well as Huerta, would be responsible for the state diagrams in the requirements documentation. I added state diagram for the costumer, manager and WishList. After completing the diagrams and uploading them into the document, I committed the change to the repository and completed the general wiki for week 6.
