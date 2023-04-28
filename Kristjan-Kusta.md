@@ -11,4 +11,8 @@ During week 3, we presented our project idea in class, and I was added as a coll
 We made a meeting with the group members and we divided the topis between us. I proposed the idea of store locator where the system can include a store locator feature that shows customers the nearest physical store location based on their location and also integration with social media where the system can integrate with social media platforms to allow customers to share their favorite products or promotions with their friends and followers.
 
 # **Week 5** 
-In the requirements documentation I had the responsibility to finish the dependencies. I finished with that part and wrote on the wikis about my week. 
+In the requirements documentation I had the responsibility to finish the dependencies. I finished with that part and wrote on the wikis about my week.
+ 
+# **Week 6**
+For this week I was responsible to create some uses cases . I did the customers, manager and clerk use cases  and uploaded them on git .
+
