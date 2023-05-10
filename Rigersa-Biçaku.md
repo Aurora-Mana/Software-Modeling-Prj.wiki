@@ -20,3 +20,11 @@ The group held a meeting discussing wikis and division of work after talking wit
 # Week 6 
 For this week I was responsible to create some activity diagrams . I did the user log in / adding new products / purchasing products activity diagrams and uploaded them on git .
 
+#Week 7 
+During this week we had the routine meeting with the teacher where we disccused what we should change about the added parts . I updated 3 more activity diagrams : Manager adding/removing/offering // Managing of the reports //Customer order tracking and product comparison .
+
+#Week 8 
+MIDTERMS WEEK 
+
+#Week 9 
+Here I  made some little changes on one of my activity diagrams and finally finalized all my work .
