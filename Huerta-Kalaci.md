@@ -23,3 +23,20 @@ During this week I was grouped up with Aurora Mana and we were assigned the duty
 5. State diagram for Wishlist.
 
 I created the state diagram for the clerks and admin/owner.
+
+## Week 7
+After receiving feedback from the teacher regarding our UML diagrams I participated in our group meeting. I was advised by the team leader to make some changes to the state diagrams I had done.
+
+## Week 8
+Midterm week
+
+## Week 9
+I made the requested changes to the state diagrams and created the following diagrams:
+
+1. Checking revenue
+2. Check out (Clerk checking out a customer)
+3. Log in
+4. Sign up
+5. Product management
+
+I also wrote down a portion of the functional requirements (section 3.1) in the document. I submitted all the state diagrams in the specified folder of our repository as per teachers request and reported back to our team leader.
