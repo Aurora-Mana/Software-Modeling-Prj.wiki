@@ -36,3 +36,13 @@ As the project and groups were not created yet, nothing happened this week.
 2. The group completed the use cases, activity and state diagrams for the project.
 
 [MeetingReportForm (3).docx](https://github.com/Aurora-Mana/Software-Modeling-Prj/files/11257128/MeetingReportForm.3.docx)
+
+## Week 7
+We discussed the diagrams created, receiving feedback from the lab professor. Seeing as we had a small number of diagrams prepared the teacher advised us to add more for next time. The group then held a meeting discussing how to improve the existing diagrams, and the number of new ones to be added.
+
+## Week 8
+No work was done during this week as midterms took place.
+
+## Week 9
+1. The group presented the improved diagrams and the new ones during lab hours, as well as a portion of section 3.1 of the Requirement Documentation.
+2. A folder containing all UML diagrams created until now was created and then uploaded to github to be evaluated. 
