@@ -40,8 +40,12 @@ As the project and groups were not created yet, nothing happened this week.
 ## Week 7
 We discussed the diagrams created, receiving feedback from the lab professor. Seeing as we had a small number of diagrams prepared the teacher advised us to add more for next time. The group then held a meeting discussing how to improve the existing diagrams, and the number of new ones to be added.
 
+[MeetingReportForm (4).docx](https://github.com/Aurora-Mana/Software-Modeling-Prj/files/11447360/MeetingReportForm.4.docx)
+
+
 ## Week 8
-No work was done during this week as midterms took place.
+No work was done during this week as midterms took place, except for the project report document which was uploaded in google classroom by each group member. 
+
 
 ## Week 9
 1. The group presented the improved diagrams and the new ones during lab hours, as well as a portion of section 3.1 of the Requirement Documentation.
