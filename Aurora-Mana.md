@@ -28,4 +28,7 @@ We presented the created diagrams in the lab session, where we received feedback
 Since midterms were held this week, not much progress was done with the project, however I completed and uploaded the project report we had as an assignment.
 
 ## Week 9
+I continued working on improving the state diagrams and taking into account new ones.
+
+## Week 10
 We continued to add more diagrams. I created and added the Purchase History, and Place an Order diagram. The latter contains the checking out functionality previously removed from Customer as it made it far too complicated. My Place Order diagram is connected to Checking Out diagram made by Huerta. Mine is from the point of view of the customer while the check out will be done from the clerk's perspective. During this week I, alongside my group members, presented the improved diagrams to the teacher and in accordance to her instructions I created a folder containing all UML diagrams made so far and committed it to the repository. I also updated the general wiki which includes a meeting report written by me for week 7. In addition, I edited the Requirements doc as to give the documentation a more coherent, homogeneous look.
