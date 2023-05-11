@@ -46,7 +46,9 @@ We discussed the diagrams created, receiving feedback from the lab professor. Se
 ## Week 8
 No work was done during this week as midterms took place, except for the project report document which was uploaded in google classroom by each group member. 
 
-
 ## Week 9
+The group continued working on improving the diagrams already created and brainstorming for new diagrams.
+
+## Week 10
 1. The group presented the improved diagrams and the new ones during lab hours, as well as a portion of section 3.1 of the Requirement Documentation.
 2. A folder containing all UML diagrams created until now was created and then uploaded to github to be evaluated. 
