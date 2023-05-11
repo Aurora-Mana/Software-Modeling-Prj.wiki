@@ -20,3 +20,12 @@ The group held a meeting discussing wikis and division of work. It was decided I
 
 ## Week 6
 The group held a meeting discussing division of work. I arranged for two member to tackle each diagram. It was decided that I, together with Huerta, would be responsible for the state diagrams in the requirements documentation. I added state diagram for the costumer, manager and WishList. After completing the diagrams and uploading them into the document, I committed the change to the repository and completed the general wiki for week 6.
+
+## Week 7
+We presented the created diagrams in the lab session, where we received feedback from the teacher. The diagrams were too low in numbers, so during the meeting we agreed on increasing their numbers. I changed the diagrams for customer and manager so the composite states contained only entry/exit or do/exits as per the teacher's suggestion and added the Add to Cart state diagram. The more complicated diagrams were either simplified or separated, i.e., the previous Manager diagram contained the Check Revenue feature as something the manager can do, however in the updated version the Check Revenue became a separate state diagram. Since both Owner and Manager had this feature only one of us, Huerta, created the Check Revenue, since it would be the same for both users. 
+
+## Week 8
+Since midterms were held this week, not much progress was done with the project, however I completed and uploaded the project report we had as an assignment.
+
+## Week 9
+We continued to add more diagrams. I created and added the Purchase History, and Place an Order diagram. The latter contains the checking out functionality previously removed from Customer as it made it far too complicated. My Place Order diagram is connected to Checking Out diagram made by Huerta. Mine is from the point of view of the customer while the check out will be done from the clerk's perspective. During this week I, alongside my group members, presented the improved diagrams to the teacher and in accordance to her instructions I created a folder containing all UML diagrams made so far and committed it to the repository. I also updated the general wiki which includes a meeting report written by me for week 7. In addition, I edited the Requirements doc as to give the documentation a more coherent, homogeneous look.
