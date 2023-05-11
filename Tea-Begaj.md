@@ -15,3 +15,12 @@ After the meeting with the group and the teacher, we separated our work where I 
 
 # Week 6 
 During this week when we have handled another duty, I was responsible to make 3 of the activity diagrams which were: Customer creating an account, items checking, and owner checking the orders.
+
+# Week 7
+During this week, we had the regular meeting with the teacher where we discussed the revisions required for the added more diagram. As a result, I made modifications to 2 additional activity diagrams: "System prepares order" and "Clerk approves the order," using an alternative approach.
+
+# Week 8
+Midterms Week
+
+# Week 9
+I made some minor adjustments to one of my activity diagrams and ultimately completed all my tasks.
