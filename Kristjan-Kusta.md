@@ -16,3 +16,11 @@ In the requirements documentation I had the responsibility to finish the depende
 # **Week 6**
 For this week I was responsible to create some uses cases . I did the customers, manager and clerk use cases  and uploaded them on git .
 
+# **Week 7**
+In this week we had our routine meetings with the teacher.We discussed for the last details of our project.I added the last use cases diagrams which included all stakeholders 
+
+# **Week 8**
+MIDTERM EXAM
+
+# **Week 9**
+We  finalised the project successfully.
