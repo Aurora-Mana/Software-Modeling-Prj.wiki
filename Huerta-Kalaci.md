@@ -1,6 +1,5 @@
 ## Week 2
-Joined the group
-.
+Joined the group.
 
 ## Week 3
 Joined the repository via invite and used Git bash to clone the repository locally.
@@ -42,3 +41,7 @@ I made the requested changes to the state diagrams and created the following dia
 ## Week 10
 
 I wrote down a portion of the functional requirements (section 3.1) in the document. I submitted all the state diagrams in the specified folder of our repository as per the teacher's request and reported back to our team leader.
+
+## Week 11
+
+I made some adjustments to the requirements I wrote down in the document last week. Reviewed and verified some of the functional requirements that were documented.
