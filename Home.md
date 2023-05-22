@@ -52,3 +52,11 @@ The group continued working on improving the diagrams already created and brains
 ## Week 10
 1. The group presented the improved diagrams and the new ones during lab hours, as well as a portion of section 3.1 of the Requirement Documentation.
 2. A folder containing all UML diagrams created until now was created and then uploaded to github to be evaluated. 
+
+## Week 11
+1. The group worked on the Functional Requirements part of the documentation.
+2. We presented the work in the lab, confirming the need to add the date and people assigned to approve of each requirement.
+
+## Week 12
+1. The group worked on additional diagrams, sequence, communication and class diagrams, diving the work in groups of 2.
+2. The work was presented in the lab.
