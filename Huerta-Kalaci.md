@@ -40,8 +40,19 @@ I made the requested changes to the state diagrams and created the following dia
 
 ## Week 10
 
-I wrote down a portion of the functional requirements (section 3.1) in the document, to be exact I wrote down the first 27 requirements. I submitted all the state diagrams in the specified folder of our repository as per the teacher's request and reported back to our team leader.
+I wrote down the document's first 27 functional requirements (section 3.1). I submitted all the state diagrams in the specified folder of our repository as per the teacher's request and reported back to our team leader.
 
 ## Week 11
 
 I made some adjustments to the requirements I wrote down in the document last week. Reviewed and verified some of the functional requirements that were documented.
+
+## Week 12
+
+This week I was assigned to work with Aurora Mana to create the class diagrams. I was assigned to create the class diagram for:
+
+1. Clerk
+2. Owner
+
+After we made our individual diagrams, we then joined them together in one class diagram.
+
+
