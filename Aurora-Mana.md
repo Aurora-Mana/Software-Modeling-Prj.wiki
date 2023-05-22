@@ -32,3 +32,9 @@ I continued working on improving the state diagrams and creating new ones. I cre
 
 ## Week 10
 During this week I, alongside my group members, presented the improved diagrams to the teacher and in accordance to her instructions I created a folder containing all UML diagrams made so far and committed it to the repository. I also updated the general wiki which includes a meeting report written by me for week 7. In addition, I edited the Requirements doc as to give the documentation a more coherent, homogeneous look.
+
+## Week 11
+During this week, I worked on the functional requirement part of the document, by adding my share of requirements and the necessary comments describing them. I also completed the general wiki for the week and then presented the work in the lab.
+
+## Week 12
+During this week, alongside Huerta Kalaci, I worked on class diagrams for the project. I created the Customer and Manager class diagram.
