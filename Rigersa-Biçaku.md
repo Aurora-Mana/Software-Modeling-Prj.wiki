@@ -41,4 +41,15 @@ R_40 | The system should offer a personalized shopping   experience. Based on th
 
 # Week 11
 I had the responsibility to work on sequence diagrams ,Where i did the followings :
+1.After user logs in and places an order 
+2. Customer Tracks an Order
+3. Customer Purchases a Product
+4.Managers check monthly sales report 
+
+# Week 12 
+We had the responsibility to work on the non-functional requirements when i filled the :
+1. User interface requirements 
+2. Usability 
+3. Efficiency 
+
 
