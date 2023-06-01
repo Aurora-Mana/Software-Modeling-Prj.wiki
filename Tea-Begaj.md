@@ -23,4 +23,23 @@ During this week, we had the regular meeting with the teacher where we discussed
 Midterms Week
 
 # Week 9
-I made some minor adjustments to one of my activity diagrams and ultimately completed all my tasks.
+I made some minor adjustments to one of my activity diagrams and ultimately completed all my tasks. 
+
+# Week 10
+During our lab hours, we presented the improved diagrams and introduced new ones. Additionally, we made enhancements to section 3.1 of the Requirement Documentation by including additional information. In terms of requirements, I appended the following:
+> The system should provide customized product recommendations based on the customer's purchase history or search history.
+> The system should support multiple payment options, including credit cards, debit cards, and digital wallets, to accommodate customers' preferences.
+> The system should include a blog management feature where the owner can add and remove offers, choose the product of the day, and display available discounts.
+> The system should allow the manager to check the products purchased by a specific user, with only the username displayed for privacy reasons.
+> The system should allow the manager to check the list of buyers for a specific product, with only the username displayed for privacy reasons.
+
+# Week 11
+As a group, we focused on the Functional Requirements section of the documentation during our work. We presented our progress in the lab and identified the need to include the date and the responsible individuals assigned to approve each requirement. Understanding the importance of traceability and accountability, I took the initiative to enhance the documentation by adding the specific dates and the respective individuals responsible for approving each requirement. This addition ensures a clear understanding of the approval process and facilitates effective collaboration within the project team.
+
+# Week 12
+In this meeting, we separated our work where I was responsible to fill the part of sequence diagrams, and I added: Appointment, Admin modifies services,
+Preparing order.
+
+# Week 13
+During the twentieth week, our team made progress on the non-functional requirements section of the project. Specifically, I contributed by adding the following aspects: Performance Requirements, Responsiveness, Dependability, and Availability. These additions aim to address important aspects of the system's performance, its ability to respond to user interactions, its reliability, and its availability for use by users. By including these requirements, we aim to ensure that the system meets the necessary standards and provides a seamless and dependable user experience.
+
