@@ -48,11 +48,13 @@ I made some adjustments to the requirements I wrote down in the document last we
 
 ## Week 12
 
-This week I was assigned to work with Aurora Mana to create the class diagrams. I was assigned to create the class diagram for:
+I was assigned to work with Aurora Mana to create the class diagrams this week. I was assigned to create the class diagram for:
 
 1. Clerk
 2. Owner
 
-After we made our individual diagrams, we then joined them together in one class diagram.
+After making our individual diagrams, we joined them together in one class diagram.
 
+## Week 13
 
+Did some touch ups on the documentation and did s swift review of it.
