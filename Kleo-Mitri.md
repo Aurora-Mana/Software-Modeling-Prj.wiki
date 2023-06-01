@@ -23,4 +23,16 @@ During Week 5, my main task revolved around completing the dependencies outlined
 
 In Week 6, my focus shifted towards generating a set of use cases. I took responsibility for creating use cases for customers, managers, and clerks, ensuring that each scenario was thoroughly defined. To facilitate collaboration and version control, I uploaded these use cases to the Git repository.
 
+## Week 7
+This week, we had our regular meetings with the teacher where we talked about the final aspects of our project. We covered the remaining details and I included the latest use case diagrams that encompassed all the stakeholders.
+
+## Week 8
+MIDTERM EXAM
+
+## Week 9
+We finalised the project successfully.
+
+
+
+
 
