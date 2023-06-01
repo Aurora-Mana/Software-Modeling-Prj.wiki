@@ -24,3 +24,11 @@ MIDTERM EXAM
 
 # **Week 9**
 We  finalised the project successfully.
+
+# **Week 10**
+As a group we presented the improved diagrams and the new ones during lab hours, as well as added some informations to section 3.1 of the Requirement Documentation.
+
+# **Week 11
+
+I had the responsibility to work on communication diagrams 
+
