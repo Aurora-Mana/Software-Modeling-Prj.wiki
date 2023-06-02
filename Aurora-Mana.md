@@ -38,3 +38,7 @@ During this week, I worked on the functional requirement part of the document, b
 
 ## Week 12
 During this week, alongside Huerta Kalaci, I worked on class diagrams for the project. I created the Customer and Manager class diagram.
+
+
+## Week 13
+During this week, I worked on the Domain Requirements part of the documentation. I presented my work in the lab and updated my personal and general wiki.
