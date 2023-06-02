@@ -60,3 +60,7 @@ The group continued working on improving the diagrams already created and brains
 ## Week 12
 1. The group worked on additional diagrams, sequence, communication and class diagrams, diving the work in groups of 2.
 2. The work was presented in the lab.
+
+## Week 13
+1. The group worked on section 3.2 and 3.3 Non-functional Requirements and Domain Requirements.
+2. The work was presented in the lab.
