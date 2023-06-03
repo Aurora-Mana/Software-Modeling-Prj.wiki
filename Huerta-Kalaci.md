@@ -59,5 +59,5 @@ After making our individual diagrams, we joined them together in one class diagr
 
 Did some minor adjustments on the documentation and did s swift review of it. Finished and uploaded:
 
-1. The BPMN diagram "Placing an order"
+1. Design Patterns + concrete examples where they are found
 2. ERD
