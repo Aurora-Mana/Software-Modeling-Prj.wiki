@@ -52,4 +52,10 @@ We had the responsibility to work on the non-functional requirements when i fill
 2. Usability 
 3. Efficiency 
 
+# Week 13
+
+Did some minor adjustments on the documentation and did s swift review of it. Finished and uploaded:
+The BPMN diagram "Placing an order"
+
+
 
