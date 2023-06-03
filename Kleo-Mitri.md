@@ -32,6 +32,9 @@ MIDTERM EXAM
 ## Week 9
 We finalised the project successfully.
 
+## Week 10
+As a team, we shared the enhanced diagrams and introduced new ones during our lab session. Additionally, we included additional information in section 3.1 of the Requirement Documentation. 
+
 
 
 
