@@ -28,11 +28,11 @@ We  finalised the project successfully.
 # **Week 10**
 As a group we presented the improved diagrams and the new ones during lab hours, as well as added some informations to section 3.1 of the Requirement Documentation.
 
-# **Week 11
+# **Week 11**
 
 I had the responsibility to work on communication diagrams 
  
-# **Week 12
+# **Week 12**
 
 We had the responsibility to work on the non-functional requirements when i filled the :
 
@@ -40,8 +40,8 @@ We had the responsibility to work on the non-functional requirements when i fill
  Regulatory requirements 
  Ethical requirements 
 
-# **Week 13
-I made some small changes at the communication diagrams and also added the use cases extended for 🔢 
+# **Week 13**
+I made some small changes at the communication diagrams and also added the use cases extended for 
 Log in
 Add item to cart
 Search
