@@ -31,4 +31,18 @@ As a group we presented the improved diagrams and the new ones during lab hours,
 # **Week 11
 
 I had the responsibility to work on communication diagrams 
+ 
+# **Week 12
 
+We had the responsibility to work on the non-functional requirements when i filled the :
+
+ Development requirements 
+ Regulatory requirements 
+ Ethical requirements 
+
+# **Week 13
+I made some small changes at the communication diagrams and also added the use cases extended for 🔢 
+Log in
+Add item to cart
+Search
+Wishlist
