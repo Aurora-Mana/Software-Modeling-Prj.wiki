@@ -35,6 +35,17 @@ We finalised the project successfully.
 ## Week 10
 As a team, we shared the enhanced diagrams and introduced new ones during our lab session. Additionally, we included additional information in section 3.1 of the Requirement Documentation. 
 
+## Week 11
+I had the responsibility to work on communication diagrams
+
+## Week 12
+We had the responsibility to work on the non-functional requirements when i filled the :
+
+Development requirements Regulatory requirements Ethical requirements
+
+## Week 13
+ made some small changes at the communication diagrams and also added the use cases extended for Log in Add item to cart Search Wishlist
+
 
 
 
